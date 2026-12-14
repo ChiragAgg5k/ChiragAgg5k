@@ -22,4 +22,9 @@ I am Chirag Aggarwal, a Platform Engineer and an Open Source Enthusiast
 
 **Let's chat about:** platform engineering, open-source, collaboration, or just for fun 💬
 
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChiragAgg5k)
+<a href="https://github.com/sponsors/ChiragAgg5k">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sponsor-dark.svg">
+    <img src="./assets/sponsor-light.svg" alt="Sponsor" height="34">
+  </picture>
+</a>
