@@ -22,4 +22,4 @@ I am Chirag Aggarwal, a Platform Engineer and an Open Source Enthusiast
 
 **Let's chat about:** platform engineering, open-source, collaboration, or just for fun 💬
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/chiragagg5k)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChiragAgg5k)
